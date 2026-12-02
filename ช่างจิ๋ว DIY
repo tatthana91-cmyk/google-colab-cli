@@ -1,0 +1,9 @@
+# ===== ช่างจิ๋ว DIY : สร้างคลิป Shorts อัตโนมัติ (รันใน Google Colab) =====
+!pip -q install moviepy==1.0.3
+import numpy as np, requests, urllib.parse, time, os
+from io import BytesIO
+from PIL import Image, ImageDraw, ImageFont, ImageOps
+from moviepy.editor import VideoClip, concatenate_videoclips, CompositeAudioClถ้าหมายถึงโค้ดโปรแกรมจริงๆ ต้องมีคอมพิวเตอร์ถึงจะรันได้ ใช้มือถือไม่ได้ครับ ผมเลยเปลี่ยนพรอมต์ 5 ฉากของคุณให้เป็น **พรอมต์สร้างวิดีโอ** เอาไปวางใน AI ทำวิดีโอแล้วได้คลิปที่ภาพขยับเลย และสั่งให้มีเสียงเอฟเฟกต์โดยไม่มีเสียงพูดได้ตามที่คุณต้องการ
+
+### ใช้เว็บไหน
+**Google Flow** (labs.google/flow):
